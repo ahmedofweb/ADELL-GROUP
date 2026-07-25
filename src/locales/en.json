@@ -1,0 +1,79 @@
+{
+    "navbar": {
+      "about": "About",
+      "services": "Services",
+      "portfolio": "Portfolio",
+      "availability": "Requesting",
+      "contact": "Contact"
+    },
+
+    "hero": {
+        "title": "Creating spaces where quality meets inspiration.",
+        "description": "SIA ADELL GROUP LV specializes in professional interior finishing, plastering, painting, drywall installation and tile work for homes, apartments and commercial spaces across Latvia.",
+        "button": "Get a Free Quote"
+      },
+
+      "heroSlides": {
+        "plastering": "Professional Plastering",
+        "finishing": "Wall Finishing & Smoothing",
+        "painting": "Interior Painting",
+        "drywall": "Drywall Installation",
+        "tiles": "Tile Installation"
+      },
+
+      "about": {
+        "title": "About Us",
+        "description": "SIA ADELL GROUP LV specializes in professional interior finishing for apartments, private houses, and commercial spaces across Latvia. Backed by over 15 years of craftsmanship, our team delivers quality, precision, and reliable results. Based in Riga, we proudly serve clients throughout Latvia."
+      },
+
+      "services": {
+        "title": "Our Services",
+    
+        "plastering": {
+          "title": "Plastering",
+          "description": "Smooth and professional wall and ceiling plastering."
+        },
+    
+        "putty": {
+          "title": "Wall Putty",
+          "description": "Surface preparation for premium quality finishes."
+        },
+    
+        "painting": {
+          "title": "Painting",
+          "description": "Interior painting using quality materials and clean workmanship."
+        },
+    
+        "drywall": {
+          "title": "Drywall (Gypsum Board)",
+          "description": "Installation of gypsum board walls and ceilings."
+        },
+    
+        "tiles": {
+          "title": "Tile Installation",
+          "description": "Professional bathroom and toilet tiling."
+        }
+      },
+
+      "portfolio" : {
+        "title": "Explore the work we've completed",
+        "text": "Coming soon..."
+      },
+
+      "reservation": {
+        "title": "Request now",
+        "description": "We will contact you as soon as possible!",
+        "name": "Your name",
+        "phone": "Phone number",
+        "selectService": "Choose a service",
+        "email": "Email",
+        "message": "Tell us about your project (optional)",
+        "button": "Send request",
+        "received": "We received your request"
+      },
+      
+      
+      "contact": {
+        "companyType": "Limited Liability Company ADELL GROUP officially registered in Latvia, 2026."
+      }
+  }

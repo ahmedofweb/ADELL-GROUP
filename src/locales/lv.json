@@ -1,0 +1,78 @@
+{
+    "navbar": {
+      "about": "Par mums",
+      "services": "Pakalpojumi",
+      "portfolio": "Portfolio",
+      "availability": "Pieprasījums",
+      "contact": "Kontakti"
+    },
+
+    "hero": {
+        "title": "Veidojam telpas, kur kvalitāte satiekas ar iedvesmu.",
+        "description": "SIA ADELL GROUP LV specializējas profesionālā interjera apdarē, apmešanā, krāsošanā, ģipškartona montāžā un flīzēšanā mājām, dzīvokļiem un komerctelpām visā Latvijā.",
+        "button": "Saņemt bezmaksas piedāvājumu"
+      },
+
+      "heroSlides": {
+        "plastering": "Profesionāla apmešana",
+        "finishing": "Sienu izlīdzināšana un apdare",
+        "painting": "Interjera krāsošana",
+        "drywall": "Ģipškartona uzstādīšana",
+        "tiles": "Flīzēšanas darbi"
+      },
+
+      "about": {
+        "title": "Par mums",
+        "description": "SIA ADELL GROUP LV specializējas profesionālos interjera apdares darbos dzīvokļiem, privātmājām un komerctelpām visā Latvijā. Mūsu meistaru komandai ir vairāk nekā 15 gadu pieredze, nodrošinot kvalitāti, precizitāti un uzticamus rezultātus. Uzņēmums atrodas Rīgā un apkalpo klientus visā Latvijā."
+      },
+
+      "services": {
+        "title": "Mūsu pakalpojumi",
+    
+        "plastering": {
+          "title": "Apmešana",
+          "description": "Profesionāla sienu un griestu apmešana."
+        },
+    
+        "putty": {
+          "title": "Špaktelēšana",
+          "description": "Virsmas sagatavošana augstas kvalitātes apdarei."
+        },
+    
+        "painting": {
+          "title": "Krāsošana",
+          "description": "Interjera krāsošana ar kvalitatīviem materiāliem un precīzu darbu."
+        },
+    
+        "drywall": {
+          "title": "Ģipškartona montāža",
+          "description": "Ģipškartona sienu un griestu izbūve."
+        },
+    
+        "tiles": {
+          "title": "Flīzēšana",
+          "description": "Profesionāla vannas istabu un tualešu flīzēšana."
+        }
+      },
+
+      "portfolio": {
+        "title": "Iepazīstieties ar mūsu paveiktajiem darbiem",
+        "text": "Drīzumā..."
+      },
+      
+      "reservation": {
+        "title": "Nosūtīt pieprasījumu",
+        "description": "Mēs ar jums sazināsimies pēc iespējas drīzāk!",
+        "name": "Jūsu vārds",
+        "phone": "Tālruņa numurs",
+        "selectService": "Izvēlieties pakalpojumu",
+        "email": "E-pasts",
+        "message": "Pastāstiet par savu projektu (nav obligāti)",
+        "button": "Nosūtīt pieprasījumu",
+        "received": "Mēs saņēmām jūsu pieprasījumu"
+      },
+
+      "contact": {
+        "companyType": "Sabiedrība ar ierobežotu atbildību ADELL GROUP, oficiāli reģistrēta Latvijā 2026. gadā."
+      }
+  }

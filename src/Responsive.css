@@ -1,0 +1,804 @@
+/* ============================= */
+/* TABLETS */
+/* ============================= */
+
+@media (max-width: 1024px) {
+
+
+    /* NAVBAR */
+    
+    .navbar {
+        padding: 5px 4%;
+    }
+    
+    .logo {
+        margin-left: 0;
+    }
+    
+    .logo img {
+        height: 65px;
+    }
+    
+    .navbar ul {
+        gap: 20px;
+        font-size: 17px;
+    }
+    
+    .navbar h2 {
+        font-size: 24px;
+    }
+    
+    
+    
+    /* HERO */
+    
+    .hero {
+    
+        flex-direction: column;
+    
+        gap: 40px;
+    
+        padding: 60px 5%;
+    
+    }
+    
+    
+    .hero-text h1 {
+    
+        font-size: 34px;
+    
+    }
+    
+    
+    .hero-text p {
+    
+        font-size: 18px;
+    
+    }
+    
+    
+    .hero-image {
+    
+        width:100%;
+    
+        height:350px;
+    
+    }
+    
+    
+    
+    /* SECTIONS */
+    
+    .section {
+    
+        padding:70px 5%;
+    
+    }
+    
+    
+    .section h2 {
+    
+        font-size:36px;
+    
+    }
+    
+    
+    
+    /* ABOUT */
+    
+    
+    .aboutsection {
+    
+        flex-direction:column;
+    
+    }
+    
+    
+    .aboutsection img {
+    
+        width:100%;
+    
+    }
+    
+    
+    .aboutsection p {
+    
+        font-size:20px;
+    
+    }
+    
+    
+    
+    /* RESERVATION */
+    
+    
+    .reservation {
+    
+        flex-direction:column;
+    
+        padding:70px 5%;
+    
+        gap:40px;
+    
+    }
+    
+    
+    .reservation-info,
+    .reservation-form {
+    
+        max-width:600px;
+    
+        width:100%;
+    
+    }
+    
+    
+    .reservation-info h2 {
+    
+        font-size:32px;
+    
+    }
+    
+    
+    
+    /* CONTACT */
+    
+    
+    .contact {
+    
+        padding:60px 5% 0;
+    
+    }
+    
+    
+    .contact-content {
+    
+        flex-direction:column;
+    
+        gap:40px;
+    
+    }
+    
+    
+    .contact-details {
+    
+        text-align:left;
+    
+    }
+    
+    
+    }
+    
+    
+    
+    
+    
+    /* ============================= */
+    /* MOBILE */
+    /* ============================= */
+    .hamburger {
+        display:none;
+    }
+    
+    @media (max-width:768px) {
+    
+    
+    
+    body {
+    
+        overflow-x:hidden;
+    
+    }
+    
+    /* PHONE CALL BUTTON*/
+    .call-button {
+
+        width:58px;
+    
+        height:58px;
+    
+        right:20px;
+    
+        bottom:20px;
+    
+        font-size:28px;
+    
+    }
+
+    /* NAVBAR */
+    
+    
+    /* MOBILE NAVBAR */
+
+
+.navbar {
+
+    flex-direction:row;
+    justify-content:space-between;
+    padding:10px 20px;
+
+}
+
+
+.logo img {
+
+    height:55px;
+
+}
+
+
+/* HAMBURGER */
+
+
+.hamburger {
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    gap:7px;
+
+    width:30px;
+
+    height:30px;
+
+    border:none;
+
+    background:transparent;
+
+    cursor:pointer;
+
+    z-index:200;
+
+    position:relative;
+
+}
+
+
+.hamburger span {
+
+    height:3px;
+
+    width:100%;
+
+    background:#1e3a8a;
+
+    border-radius:5px;
+
+    transition:.3s;
+
+}
+
+/* HAMBURGER ANIMATION */
+
+
+.hamburger.active span:nth-child(1) {
+
+    transform: rotate(45deg);
+
+    position: absolute;
+
+}
+
+
+.hamburger.active span:nth-child(2) {
+
+    opacity:0;
+
+}
+
+
+.hamburger.active span:nth-child(3) {
+
+    transform: rotate(-45deg);
+
+    position: absolute;
+
+}
+
+
+
+/* MENU CONTAINER */
+
+
+.navbar-content {
+
+    position:absolute;
+
+    top:75px;
+
+    left:0;
+
+    width:100%;
+
+    background:white;
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    gap:25px;
+
+    padding:30px 0;
+
+    transform:translateY(-150%);
+
+    transition:.35s ease;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.12);
+
+}
+
+
+
+/* OPEN MENU */
+
+
+.navbar-content.open {
+
+    transform:translateY(0);
+
+}
+
+
+
+.navbar ul {
+
+    flex-direction:column;
+
+    align-items:center;
+
+    gap:20px;
+
+    font-size:18px;
+
+}
+
+
+
+.languages {
+
+    justify-content:center;
+
+}
+
+
+
+    
+   /* ================= HERO MOBILE ================= */
+
+/* ================= HERO MOBILE ================= */
+
+.hero {
+
+    min-height: 600px;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: flex-start;
+
+    padding: 90px 20px 30px;
+
+    gap: 20px;
+
+    text-align: center;
+
+}
+
+
+.hero-text {
+
+    width: 100%;
+    padding-bottom: 0;
+
+}
+
+
+.hero-text h1 {
+
+    font-size: 28px;
+
+    line-height: 1.2;
+
+}
+
+
+.hero-text p {
+
+    margin-top: 15px;
+
+    font-size: 15px;
+
+    line-height: 1.6;
+
+}
+
+
+.hero-text button {
+
+    width: 100%;
+
+    max-width: 320px;
+
+    margin-top: 18px;
+
+}
+
+
+/* ================= SLIDER ================= */
+
+.hero-image {
+
+    width: 100%;
+
+    max-width: 100%;
+
+    height: 700px;
+
+    margin-top: 20px;
+
+    border-radius: 14px;
+
+    overflow: hidden;
+
+    box-shadow: 0 15px 35px rgba(0,0,0,.18);
+
+}
+
+
+.slide {
+    width: 100%;
+    height: 100%;
+}
+
+
+.slide img {
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+}
+
+
+/* ================= TITLE ================= */
+
+.slide-title {
+
+    left: 18px;
+
+    right: 18px;
+
+
+    padding: 12px 18px;
+
+    font-size: 17px;
+
+    font-weight: 700;
+
+    color: white;
+
+    text-align: center;
+
+    border-left: none;
+
+    border-radius: 12px;
+
+    background: none;
+
+    backdrop-filter: none;
+
+}
+
+
+/* Dark gradient */
+
+.image-overlay {
+
+    height: 35%;
+
+}
+    
+    /* GENERAL SECTION */
+    
+    
+    .section {
+    
+        padding:60px 20px;
+    
+    }
+    
+    
+    .section h2 {
+    
+        font-size:30px;
+    
+    }
+    
+    
+    
+    /* SERVICES */
+    
+    
+    .services {
+    
+        grid-template-columns:1fr;
+    
+        gap:20px;
+    
+    }
+    
+    
+    .card {
+    
+        padding:25px;
+    
+    }
+    
+    
+    
+    /* PORTFOLIO */
+    
+    
+    .portfolio-slider {
+    
+        gap:15px;
+    
+    }
+    
+    
+    .video-card video {
+    
+        width:190px;
+    
+        height:330px;
+    
+    }
+    
+    
+    
+    /* RESERVATION */
+    
+    
+    .reservation {
+    
+        min-height:auto;
+    
+        padding:60px 20px;
+    
+    }
+    
+    
+    .reservation-info {
+    
+        padding:20px;
+    
+    }
+    
+    
+    .reservation-info h2 {
+    
+        font-size:28px;
+    
+    }
+    
+    
+    .reservation-info p {
+    
+        font-size:16px;
+    
+    }
+    
+    
+    .reservation-form {
+    
+        padding:25px;
+    
+    }
+    
+    
+    .reservation-form input,
+    .reservation-form select,
+    .reservation-form textarea {
+    
+        font-size:15px;
+    
+    }
+    
+    
+    
+    /* SUCCESS SCREEN */
+    
+    
+    .success-check {
+    
+        width:90px;
+    
+        height:90px;
+    
+        font-size:60px;
+    
+    }
+    
+    
+    .success-content h2 {
+    
+        font-size:24px;
+    
+    }
+
+    .reservation-success{
+
+        padding:30px 22px;
+    
+    }
+    
+    .reservation-success-check{
+    
+        width:80px;
+    
+        height:80px;
+    
+        font-size:45px;
+    
+    }
+    
+    .reservation-success h2{
+    
+        font-size:24px;
+    
+    }
+    
+    .reservation-success p{
+    
+        font-size:15px;
+    
+    }
+    
+    
+    
+    /* CONTACT */
+    
+    
+    .company-info h2 {
+    
+        font-size:26px;
+    
+    }
+    
+    
+    .company-info p {
+    
+        font-size:15px;
+    
+    }
+    
+    
+    .contact-details p {
+    
+        font-size:15px;
+    
+    }
+    
+    
+    
+    /* MOVING TEXT */
+    
+    
+    .moving-text {
+    
+        font-size:90px;
+    
+        padding-right:40px;
+    
+    }
+    
+    
+    }
+    
+    
+    
+    
+    
+    
+    /* ============================= */
+    /* SMALL PHONES */
+    /* ============================= */
+    
+    
+    @media (max-width:480px) {
+    
+    
+    
+    .navbar ul {
+    
+        gap:10px;
+    
+        font-size:14px;
+    
+    }
+    
+    
+    
+    .languages button {
+    
+        font-size:13px;
+    
+    }
+    
+    
+    .hero-text h1 {
+    
+        font-size:26px;
+    
+    }
+    
+    
+    .hero-image {
+    
+        height:220px;
+    
+    }
+    
+    
+    .slide-title {
+    
+        font-size:16px;
+    
+    }
+    
+    
+    .section h2 {
+    
+        font-size:26px;
+    
+    }
+    
+    
+    .card p {
+    
+        font-size:15px;
+    
+    }
+    
+    
+    .reservation-form {
+    
+        padding:18px;
+    
+    }
+    
+    
+    .reservation-form button {
+    
+        font-size:16px;
+    
+    }
+    
+    
+    .video-card video {
+    
+        width:170px;
+    
+        height:300px;
+    
+    }
+    
+    
+    .moving-text {
+    
+        font-size:70px;
+    
+    }
+    
+    
+    
+    }
