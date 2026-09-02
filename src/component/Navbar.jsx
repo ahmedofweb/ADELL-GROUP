@@ -1,4 +1,4 @@
-import logo from "../images/logo.jpg";
+import logo from "../images/logo1.jpg";
 import "flag-icons/css/flag-icons.min.css";
 import { useTranslation } from "react-i18next";
 import { useState } from "react";
@@ -29,6 +29,37 @@ function Navbar() {
       <div className="logo">
         <img src={logo} alt="SIA ADELL GROUP LV" />
       </div>
+
+      <div className="languages">
+
+
+          <button
+            className={i18n.resolvedLanguage === "lv" ? "active" : ""}
+            onClick={() => changeLanguage("lv")}
+          >
+            <span className="fi fi-lv"></span>
+          </button>
+
+
+
+          <button
+            className={i18n.resolvedLanguage === "ru" ? "active" : ""}
+            onClick={() => changeLanguage("ru")}
+          >
+            <span className="fi fi-ru"></span>
+          </button>
+
+
+
+          <button
+            className={i18n.resolvedLanguage === "en" ? "active" : ""}
+            onClick={() => changeLanguage("en")}
+          >
+            <span className="fi fi-us"></span>
+          </button>
+
+
+        </div>
 
 
 
@@ -87,41 +118,6 @@ function Navbar() {
 
 
         </ul>
-
-
-
-        <div className="languages">
-
-
-          <button
-            className={i18n.resolvedLanguage === "lv" ? "active" : ""}
-            onClick={() => changeLanguage("lv")}
-          >
-            <span className="fi fi-lv"></span>
-          </button>
-
-
-
-          <button
-            className={i18n.resolvedLanguage === "ru" ? "active" : ""}
-            onClick={() => changeLanguage("ru")}
-          >
-            <span className="fi fi-ru"></span>
-          </button>
-
-
-
-          <button
-            className={i18n.resolvedLanguage === "en" ? "active" : ""}
-            onClick={() => changeLanguage("en")}
-          >
-            <span className="fi fi-us"></span>
-          </button>
-
-
-        </div>
-
-
       </div>
 
 

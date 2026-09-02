@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { useTranslation } from "react-i18next";
 import bgHero from "../images/bg_hero.jpg"
-import logo from "../images/logo.jpg"
+import logo from "../images/logo1.jpg"
 
 import hero1 from "../images/hero1.jpg";
 import hero2 from "../images/hero2.jpg";
@@ -60,11 +60,6 @@ function Hero() {
 
     <section className="hero" style={{backgroundImage: `url(${bgHero})`}}>
       <div className="hero-text">
-
-        <div className="logoinhero">
-          <span>ADELL GROUP</span>
-          <img src={logo} alt="" />
-        </div>
         <h1>
           {t("hero.title")}
         </h1>

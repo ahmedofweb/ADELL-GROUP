@@ -10,8 +10,8 @@ html {
 }
 
 body {
-  background: #ffffff;
-  color: #374151;
+  background: #0b0b0b;
+  color: #d4af37;
 }
 
 a {
@@ -34,7 +34,7 @@ a {
 
   height: 65px;
 
-  background: #16a34a;
+  background: #d4af37;
 
   color: white;
 
@@ -53,7 +53,7 @@ a {
   z-index: 999;
 
   box-shadow:
-    0 10px 25px rgba(22,163,74,0.35);
+    0 10px 25px rgba(212,175,55,0.35);
 
   animation: phonePulse 2s infinite;
 
@@ -70,7 +70,7 @@ a {
 
   transform: scale(1.12);
 
-  background:#15803d;
+  background:#b89120;
 
 }
 
@@ -85,7 +85,7 @@ a {
   0% {
 
     box-shadow:
-    0 0 0 0 rgba(22,163,74,.6);
+    0 0 0 0 rgba(212,175,55,.6);
 
   }
 
@@ -93,7 +93,7 @@ a {
   70% {
 
     box-shadow:
-    0 0 0 20px rgba(22,163,74,0);
+    0 0 0 20px rgba(212,175,55,0);
 
   }
 
@@ -101,7 +101,7 @@ a {
   100% {
 
     box-shadow:
-    0 0 0 0 rgba(22,163,74,0);
+    0 0 0 0 rgba(212,175,55,0);
 
   }
 
@@ -113,19 +113,19 @@ a {
 .navbar {
   position: sticky;
   top: 0;
-  background: white;
+  background: rgb(0, 0, 0);
   display: flex;
   justify-content: space-between;
   align-items: center;
   padding: 1px 8%;
   box-shadow: 
     0 4px 12px rgba(0, 0, 0, 0.08);
-  border-bottom: 1px solid #eeeeee;
+  border-bottom: 1px solid #27231b;
   z-index: 100;
 }
 
 .navbar h2 {
-  color: #1f2937;
+  color: #e0b83f;
   font-size: 28px;
 }
 
@@ -137,25 +137,51 @@ a {
 }
 
 .navbar a {
-  color: #374151;
+  color: #d4af37;
   font-weight: 500;
   transition: .3s;
 }
 
 .navbar a:hover {
-  color: #1e3a8a;
+  color: #e0b83f;
 }
 
 .logo {
   display: flex;
   margin-left: 50px;
   align-items: center;
+  position: relative;
+}
+
+.logo::before {
+  content: "";
+  position: absolute;
+  width: 90px;
+  height: 90px;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+
+  background: radial-gradient(
+    circle,
+    rgba(224, 184, 63, 0.85) 0%,
+    rgba(212, 175, 55, 0.45) 25%,
+    rgba(212, 175, 55, 0.18) 50%,
+    transparent 75%
+  );
+
+  filter: blur(8px);
+  z-index: 0;
+  pointer-events: none;
 }
 
 .logo img {
   height: 85px;
   width: auto;
   object-fit: contain;
+  border-radius: 50%;
+  position: relative;
+  z-index: 1;
 }
 
 
@@ -169,7 +195,7 @@ a {
   position: relative;
   font-size: 15px;
   border: 0;
-  color: #1e3a8a;
+  color: #d4af37;
   padding: 5px 10px;
   cursor: pointer;
   border-radius: 4px;
@@ -189,13 +215,13 @@ a {
   background: linear-gradient(
     90deg,
     transparent,
-    #888686,
+    #d4af37,
     transparent
   );
 
   box-shadow:
-    0 0 8px rgba(148, 154, 167, 0.45),
-    0 0 18px rgba(227, 231, 242, 0.25);
+    0 0 8px rgba(212,175,55,0.45),
+    0 0 18px rgba(212,175,55,0.18);
 
   transform: scaleX(0);
 
@@ -205,6 +231,9 @@ a {
 .languages button.active::after {
   transform: scaleX(1);
 }
+
+
+
 /* HERO */
 /* HERO */
 
@@ -236,20 +265,25 @@ a {
 
   inset: 0;
 
-  background: rgba(168, 166, 166, 0.75);
+  background: rgba(9,9,9,0.84);
 
   z-index: 0;
 
 }
 
 .logoinhero{
-  display: flex;
-  background-color: white;
-  padding-left: 5px;
+  display: contents;
+  align-items: center;
+  background-color: transparent;
+  font-size: 40px;
+  font-style: Arial;
+  margin-bottom: 150px;
+
 }
 .logoinhero img{
-  width: 20px;
-  height: 20px;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
 }
 
 
@@ -259,7 +293,6 @@ a {
   position: relative;
 
   z-index: 1;
-
 }
 
 
@@ -276,13 +309,13 @@ a {
 
   font-size: 40px;
 
-  color: #000000;
+  color: #b89120;
 
   line-height: 1.1;
 
   text-shadow:
-    0 0 8px rgba(255,255,255,0.35),
-    0 0 20px rgba(255,255,255,0.15);
+    0 0 8px rgba(212,175,55,0.22),
+    0 0 20px rgba(212,175,55,0.10);
 
   font-weight: 700;
 
@@ -300,7 +333,7 @@ a {
   max-width: 650px;
 
   text-shadow:
-    0 0 6px rgba(255,255,255,0.2);
+    0 0 6px rgba(212,175,55,0.14);
 
 }
 
@@ -309,9 +342,9 @@ a {
 
   margin-top: 40px;
 
-  background: #1e3a8a;
+  background: #000000;
 
-  color: white;
+  color: rgb(255, 191, 0);
 
   border: none;
 
@@ -330,7 +363,7 @@ a {
 
 .hero-text button:hover {
 
-  background: #16317a;
+  background: #b89120;
 
 }
 
@@ -345,11 +378,11 @@ a {
 
   position: relative;
 
-  height: 380px;
+  height: 500px;
 
   overflow: hidden;
 
-  box-shadow: 0 18px 35px rgba(0,0,0,.18);
+  box-shadow: 0 18px 35px rgba(0,0,0,.40);
 
 }
 
@@ -417,8 +450,8 @@ a {
 
   background: linear-gradient(
     to top,
-    rgba(0,0,0,.55),
-    rgba(0,0,0,.15),
+    rgba(0,0,0,.72),
+    rgba(0,0,0,.30),
     transparent
   );
 
@@ -450,16 +483,16 @@ a {
   padding: 12px 20px;
 
 
-  background: rgba(0,0,0,0.35);
+  background: rgba(0,0,0,0.50);
 
   backdrop-filter: blur(5px);
 
 
-  border-left: 3px solid #2563eb;
+  border-left: 3px solid #e0b83f;
 
 
   text-shadow:
-    0 2px 10px rgba(0,0,0,0.7);
+    0 2px 10px rgba(0,0,0,0.82);
 
 }
 /* SECTIONS */
@@ -469,7 +502,7 @@ a {
 }
 
 .section h2 {
-  color: #1f2937;
+  color: #e0b83f;
   font-size: 42px;
   margin-bottom: 25px;
   position: relative;
@@ -479,7 +512,7 @@ a {
   content: "";
   width: 70px;
   height: 4px;
-  background: #1e3a8a;
+  background: #d4af37;
   display: block;
   margin-top: 12px;
   border-radius: 10px;
@@ -491,7 +524,7 @@ a {
 
 }
 .aboutsection p{
-  background-color: #2563eb;
+  background-color: #e0b83f;
   padding: 20px;
   font-size: 25px;
   color: white;
@@ -514,17 +547,17 @@ a {
   background: white;
   border-radius: 14px;
   padding: 35px;
-  border: 1px solid #e5e7eb;
+  border: 1px solid #2c281f;
   transition: .3s;
 }
 
 .card:hover {
   transform: translateY(-6px);
-  box-shadow: 0 10px 25px rgba(0,0,0,.08);
+  box-shadow: 0 10px 25px rgba(0,0,0,.28);
 }
 
 .card h3 {
-  color: #1f2937;
+  color: #e0b83f;
   margin-bottom: 15px;
 }
 
@@ -560,7 +593,7 @@ a {
 
 .portfolio-slider::-webkit-scrollbar-thumb{
 
-  background:#1e3a8a;
+  background:#d4af37;
 
   border-radius:20px;
 
@@ -569,7 +602,7 @@ a {
 
 .portfolio-slider::-webkit-scrollbar-track{
 
-  background:#ececec;
+  background:#242019;
 
 }
 
@@ -591,7 +624,7 @@ a {
 
   border-radius:14px;
 
-  box-shadow:0 15px 35px rgba(0,0,0,.12);
+  box-shadow:0 15px 35px rgba(0,0,0,.32);
 
   transition:.3s;
 
@@ -604,7 +637,7 @@ a {
 
   transform:translateY(-6px);
 
-  box-shadow:0 22px 45px rgba(0,0,0,.18);
+  box-shadow:0 22px 45px rgba(0,0,0,.40);
 
 }
 
@@ -613,7 +646,7 @@ a {
 
 .reservation {
 
-  background:#f7f8fc;
+  background:#11100d;
 
   padding:80px 8%;
 
@@ -644,7 +677,7 @@ a {
   content: "";
   position: absolute;
   inset: 0;
-  background: rgba(0, 0, 0, 0.45);
+  background: rgba(0, 0, 0, 0.68);
   backdrop-filter: blur(3px);
   -webkit-backdrop-filter: blur(3px);
   z-index: 1;
@@ -663,7 +696,7 @@ a {
   flex:1;
 
   max-width:450px;
-  background-color: #ffffff;
+  background-color: #0b0b0b;
   border-radius: 5px;
   padding: 10px;
 
@@ -675,7 +708,7 @@ a {
 
   font-size:38px;
 
-  color:#111827;
+  color:#e0b83f;
 
   margin-bottom:20px;
 
@@ -689,7 +722,7 @@ a {
 
   line-height:1.7;
 
-  color:#444;
+  color:#c9a84d;
 
 }
 
@@ -708,7 +741,7 @@ a {
 
   border-radius:14px;
 
-  box-shadow:0 15px 40px rgba(0,0,0,.08);
+  box-shadow:0 15px 40px rgba(0,0,0,.28);
 
   display:flex;
 
@@ -730,7 +763,7 @@ a {
 
   padding:14px 16px;
 
-  border:1px solid #ddd;
+  border:1px solid #3a3428;
 
   border-radius:8px;
 
@@ -748,7 +781,7 @@ a {
 .reservation-form select:focus,
 .reservation-form textarea:focus {
 
-  border-color:#1e3a8a;
+  border-color:#d4af37;
 
 }
 
@@ -758,7 +791,7 @@ a {
 
   margin-top:10px;
 
-  background:#1e3a8a;
+  background:#d4af37;
 
   color:white;
 
@@ -780,7 +813,7 @@ a {
 
 .reservation-form button:hover {
 
-  background:#16317a;
+  background:#b89120;
 
 }
 
@@ -823,7 +856,7 @@ a {
 
   border-radius:50%;
 
-  background:#16a34a;
+  background:#d4af37;
 
   color:white;
 
@@ -845,7 +878,7 @@ a {
 
   font-size:32px;
 
-  color:#111827;
+  color:#e0b83f;
 
 }
 
@@ -857,7 +890,7 @@ a {
 
   width:100%;
 
-  background:#ffffff;
+  background:#0b0b0b;
 
   border-radius:14px;
 
@@ -873,7 +906,7 @@ a {
 
   text-align:center;
 
-  box-shadow:0 15px 40px rgba(0,0,0,.08);
+  box-shadow:0 15px 40px rgba(0,0,0,.28);
 
   position:relative;
 
@@ -889,7 +922,7 @@ a {
 
   border-radius:50%;
 
-  background:#16a34a;
+  background:#d4af37;
 
   color:white;
 
@@ -907,7 +940,7 @@ a {
 
 .reservation-success h2{
 
-  color:#111827;
+  color:#e0b83f;
 
   margin-bottom:15px;
 
@@ -917,7 +950,7 @@ a {
 
 .reservation-success p{
 
-  color:#6b7280;
+  color:#b9a86a;
 
   font-size:17px;
 
@@ -951,7 +984,7 @@ a {
 /* Placeholder sections */
 
 #contact {
-  background: #f8fafc;
+  background: #0d0d0d;
 }
 
 /* CONTACT SECTION */
@@ -959,10 +992,10 @@ a {
 /* CONTACT */
 
 .contact {
-  background: #f4f6f8;
+  background: #0f0e0c;
   overflow: hidden;
   padding: 80px 8% 0;
-  border-top: 1px solid #e5e7eb;
+  border-top: 1px solid #2c281f;
 }
 
 
@@ -982,7 +1015,7 @@ a {
 .company-info h2 {
 
   font-size: 32px;
-  color: #111827;
+  color: #e0b83f;
 
   margin-bottom: 20px;
 
@@ -993,7 +1026,7 @@ a {
 
   max-width: 450px;
 
-  color: #6b7280;
+  color: #b9a86a;
 
   line-height: 1.7;
 
@@ -1012,7 +1045,7 @@ a {
 
   margin: 12px 0;
 
-  color: #111827;
+  color: #e0b83f;
 
   font-size: 17px;
 
@@ -1051,7 +1084,7 @@ a {
 
   font-weight: 800;
 
-  color: #dbe5e2;
+  color: #2b261d;
 
   line-height: 0.9;
 
@@ -1076,4 +1109,11 @@ a {
 
   }
 
+}
+
+/* HAMBURGER / MOBILE MENU — COLOR ONLY */
+.hamburger span,
+.hamburger:hover span,
+.hamburger.active span {
+  background: #d4af37 !important;
 }
